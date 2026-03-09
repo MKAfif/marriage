@@ -1,5 +1,4 @@
 import React from 'react'
-import bgv from '../assets/dee.mp4'
 import './Invitation.css'
 
 const Invitation = () => {
@@ -10,7 +9,7 @@ const Invitation = () => {
       muted
       playsInline
     >
-      <source src={bgv} type="video/mp4" />
+      <source src="/dee.mp4" type="video/mp4" />
     </video>
   )
 }
